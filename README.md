@@ -1,5 +1,7 @@
 # Personal Voice Assistant
 
+# Live Demo: https://voice-bot-seven-sigma.vercel.app/
+
 A decoupled web app with:
 
 - `frontend/`: React + Vite + TypeScript UI
