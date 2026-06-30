@@ -1,6 +1,6 @@
 # Personal Voice Assistant
 
-# Live Demo: https://voice-bot-seven-sigma.vercel.app/
+## Live Demo: https://voice-bot-seven-sigma.vercel.app/
 
 A decoupled web app with:
 
